@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e . pyinstaller
+
+      - name: Build executable
+        run: >
+          pyinstaller --noconfirm --onefile --name rdpw
+          --add-data "rdpw/data;rdpw/data"
+          launcher.py
+
+      - name: Package
+        run: |
+          Compress-Archive -Path dist\rdpw.exe, README.md, README.es.md, LICENSE, CHANGELOG.md `
+            -DestinationPath rdpw-ng-windows-x64.zip
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: rdpw-ng-windows-x64.zip
+          generate_release_notes: true

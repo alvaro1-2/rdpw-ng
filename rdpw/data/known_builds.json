@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "updated": "2026-12-13",
+  "builds": [
+    {
+      "fixed_version": "10.0.26100.10068",
+      "string_version": "10.0.26100.9949",
+      "sha256": "9a1218e5dc448da10d0a781da765919dd3588ea1db91e3c8bb9b4fa76ce92044",
+      "status": "verified",
+      "notes": "Windows 11 26H2 (VASTEC-AIO). Probado en vivo: 3 sesiones simultaneas.",
+      "hooks": {
+        "LocalOnly": { "offset": "9FB01", "code": "jmpshort", "bytes": "EB" },
+        "SingleUser": { "offset": "AC67B", "code": "mov_eax_1_nop_2", "bytes": "B8010000009090" },
+        "DefPolicy": { "offset": "A981D", "code": "CDefPolicy_Query_r9d_rdi_jmp", "bytes": "C7873806000000010000EB" },
+        "SLInit": { "offset": "C0838", "code": "New_CSLQuery_Initialize", "bytes": "" }
+      },
+      "slinit": {
+        "bInitialized": "135340",
+        "bServerSku": "135344",
+        "lMaxUserSessions": "135348",
+        "bAppServerAllowed": "135350",
+        "bRemoteConnAllowed": "13535C",
+        "bMultimonAllowed": "135360",
+        "ulMaxDebugSessions": "135368",
+        "bFUSEnabled": "13536C"
+      }
+    },
+    {
+      "fixed_version": "10.0.26100.9949",
+      "string_version": "10.0.26100.9949",
+      "sha256": "78a3819896bd4a43d696e41a7e7610213e2b4e686d27d5b092869dbcb36910c7",
+      "status": "verified",
+      "notes": "26H2 build 9949 (validado por desensamblado, no probado en vivo).",
+      "hooks": {
+        "LocalOnly": { "offset": "9FA61", "code": "jmpshort", "bytes": "EB" },
+        "SingleUser": { "offset": "AC5DB", "code": "mov_eax_1_nop_2", "bytes": "B8010000009090" },
+        "DefPolicy": { "offset": "A977D", "code": "CDefPolicy_Query_r9d_rdi_jmp", "bytes": "C7873806000000010000EB" },
+        "SLInit": { "offset": "C0798", "code": "New_CSLQuery_Initialize", "bytes": "" }
+      },
+      "slinit": {
+        "bInitialized": "135350",
+        "bServerSku": "135354",
+        "lMaxUserSessions": "135358",
+        "bAppServerAllowed": "135360",
+        "bRemoteConnAllowed": "13536C",
+        "bMultimonAllowed": "135370",
+        "ulMaxDebugSessions": "135378",
+        "bFUSEnabled": "13537C"
+      }
+    }
+  ]
+}

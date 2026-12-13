@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rdpw-ng"
+version = "0.1.0"
+description = "Modern, verified multi-session RDP enabler for Windows 11/10 (RDP Wrapper next generation)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "RDPW-NG contributors" }]
+keywords = ["rdp", "rdpwrap", "windows", "remote-desktop", "multi-session", "termsrv"]
+classifiers = [
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = ["capstone>=5.0", "pefile>=2023.2.7"]
+
+[project.scripts]
+rdpw = "rdpw.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/alvaro1-2/rdpw-ng"
+Issues = "https://github.com/alvaro1-2/rdpw-ng/issues"
+
+[tool.setuptools.packages.find]
+include = ["rdpw*"]
+
+[tool.setuptools.package-data]
+rdpw = ["data/*.json"]

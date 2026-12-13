@@ -1,0 +1,56 @@
+name: Bug report
+description: Something does not work (install, verify, sessions, crashes)
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Attach the output of `rdpw report --out report.json`
+        after reviewing it (it contains your hostname and network profile).
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      placeholder: "Windows 11 26H2 build 26300.10075"
+    validations:
+      required: true
+  - type: input
+    id: termsrv
+    attributes:
+      label: termsrv.dll fixed version and SHA-256
+      placeholder: "10.0.26100.10068 / 9a1218e5..."
+    validations:
+      required: true
+  - type: input
+    id: rdpw
+    attributes:
+      label: RDPW-NG version
+      placeholder: "0.1.0 (or the release asset name)"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where does it fail?
+      options:
+        - detect
+        - derive
+        - install
+        - verify
+        - connecting from a client
+        - sessions / concurrency
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Commands run, output, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: rdpw report output
+      description: Paste the JSON or attach the file.
+      render: json
