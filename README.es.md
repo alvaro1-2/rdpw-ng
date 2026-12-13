@@ -127,4 +127,4 @@ Ver [CONTRIBUTING.md](CONTRIBUTING.md). La contribución más útil es un
 
 ## Licencia
 
-MIT — ver [LICENSE](LICENSE).
+MIT — ver [LICENSE](LICENSE). Componentes de terceros y aviso legal: [NOTICE](NOTICE).

@@ -125,4 +125,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contribution is a
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). Third-party components and disclaimer: [NOTICE](NOTICE).

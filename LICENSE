@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party components:
-
-* RDP Wrapper Library (c) Stas'M Corp. — Apache License 2.0
-  https://github.com/stascorp/rdpwrap
-* Capstone disassembly engine — BSD 3-Clause
-* pefile — MIT
-
-This project is not affiliated with, endorsed by, or supported by Microsoft.
-It modifies undocumented internals of Windows and is provided for laboratory
-and personal use. Multi-user Remote Desktop on Windows client editions is not
-licensed by Microsoft; see README for details.

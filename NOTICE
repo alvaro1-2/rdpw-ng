@@ -1,0 +1,24 @@
+RDPW-NG
+=======
+
+Third-party components
+----------------------
+
+* RDP Wrapper Library (c) Stas'M Corp. — Apache License 2.0
+  https://github.com/stascorp/rdpwrap
+  The official package is downloaded at install time; it is not redistributed
+  in this repository.
+
+* Capstone disassembly engine — BSD 3-Clause
+  https://www.capstone-engine.org/
+
+* pefile — MIT
+  https://github.com/erocarrera/pefile
+
+Disclaimer
+----------
+
+This project is not affiliated with, endorsed by, or supported by Microsoft.
+It modifies undocumented internals of Windows and is provided for laboratory
+and personal use. Multi-user Remote Desktop on Windows client editions is not
+licensed by Microsoft; see the README for details.
