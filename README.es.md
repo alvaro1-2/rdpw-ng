@@ -2,6 +2,12 @@
 
 **Escritorio remoto multisesión en Windows 10/11 — el mismo día que sale la build, no semanas después.**
 
+[![CI](https://github.com/alvaro1-2/rdpw-ng/actions/workflows/ci.yml/badge.svg)](https://github.com/alvaro1-2/rdpw-ng/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/alvaro1-2/rdpw-ng)](https://github.com/alvaro1-2/rdpw-ng/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**[⬇ Descargar rdpw.exe](https://github.com/alvaro1-2/rdpw-ng/releases/latest)**
+
 RDP Wrapper necesita una sección de INI escrita a mano para cada build de
 `termsrv.dll`. Cuando Windows se actualiza, la sección deja de coincidir y la
 multisesión muere en silencio: cada parche es un offset dentro de un binario

@@ -2,6 +2,13 @@
 
 **Multi-session Remote Desktop for Windows 10/11 — the day the build ships, not weeks later.**
 
+[![CI](https://github.com/alvaro1-2/rdpw-ng/actions/workflows/ci.yml/badge.svg)](https://github.com/alvaro1-2/rdpw-ng/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/alvaro1-2/rdpw-ng)](https://github.com/alvaro1-2/rdpw-ng/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+
+**[⬇ Download rdpw.exe](https://github.com/alvaro1-2/rdpw-ng/releases/latest)**
+
 RDP Wrapper needs a hand-written INI section for every `termsrv.dll` build. When
 Windows updates, the section stops matching and multi-session RDP silently dies
 (every payload is an offset into a private Microsoft binary).
